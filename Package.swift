@@ -22,23 +22,23 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "TXLiteAVSDK_TRTC",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/trtc/13.6.0.21659/TXLiteAVSDK_TRTC.xcframework.zip",
-            checksum: "335351af03e13166e9eff0b7966f0d6b2a1e6dca206ed58e9b2334897abfcaa9"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.7/trtc/13.7.0.21978/TXLiteAVSDK_TRTC.xcframework.zip",
+            checksum: "5a1a96a9bf4c477e38d24be928392ebdf996cd9762a7034a6679b2f6e0902e05"
         ),
         .binaryTarget(
             name: "TXFFmpeg",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/trtc/13.6.0.21659/TXFFmpeg.xcframework.zip",
-            checksum: "48de3a5fc0c899a1c354a99c79d851ebe9111c34ed9137ee7cff89b181dc6d4c"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.7/trtc/13.7.0.21978/TXFFmpeg.xcframework.zip",
+            checksum: "7b9ee7ac127dca3448d0ec6d8ed1feba5b09bd296dd49afa4270830938fe7466"
         ),
         .binaryTarget(
             name: "TXLiteAVSDK_ReplayKitExt",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/trtc/13.6.0.21659/TXLiteAVSDK_ReplayKitExt.xcframework.zip",
-            checksum: "b3b8032bd8f453fd05964d1746a027f699a00b9bc45950d20aeacb6e125a6a41"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.7/trtc/13.7.0.21978/TXLiteAVSDK_ReplayKitExt.xcframework.zip",
+            checksum: "7659f9f5937243071d369113344badd2b98aed9b42178c61cf773f39e4abce87"
         ),
         .binaryTarget(
             name: "TXSoundTouch",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/trtc/13.6.0.21659/TXSoundTouch.xcframework.zip",
-            checksum: "0a5dba25b28238a18cb99d47e1d3ac48dec5b3d113b14803c54eb424c9fe9f7d"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.7/trtc/13.7.0.21978/TXSoundTouch.xcframework.zip",
+            checksum: "a0481cab8e7d9d50b9d2cda95f13c12008e9a957a3d5a43176b355139e1a92f8"
         ),.target(
             name: "TRTC_SwiftPM",
             dependencies: [
